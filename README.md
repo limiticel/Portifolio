@@ -1,6 +1,6 @@
 # limiticel.github.io
 
-Portfólio pessoal de **Richard Silva** — desenvolvedor backend (Rust, APIs financeiras, integrações bancárias).
+Portfólio pessoal de **Richard Silva** — desenvolvedor backend (Python, Rust e PHP/Laravel; APIs financeiras, pagamentos e integrações bancárias).
 
 Site estático (HTML, CSS e JS puros), publicado com GitHub Pages em https://limiticel.github.io/Portifolio/.
 
